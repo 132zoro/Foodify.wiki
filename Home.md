@@ -10,6 +10,7 @@ Welcome to the Foodify wiki!
 ![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Like.png)
 ![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Payment.png)
 ![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_PostPhotos.png)
+![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_PostReview.png)
 
 
 
