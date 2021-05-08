@@ -1,0 +1,1 @@
+![](.com/132zoro/Foodify/main/pics/Foodify_Share.png)
