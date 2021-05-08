@@ -5,3 +5,8 @@ Welcome to the Foodify wiki!
 ![Login](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Login.png)
 ![Search](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Search.png)
 ![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_AppRecommendation.png)
+![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_AskMood.png)
+![](132zoro/Foodify/main/pics/Foodify_Browse_Home.png)
+![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Like.png)
+![](https://raw.githubusercontent.com/132zoro/Foodify/main/pics/Foodify_Payment.png)
+
